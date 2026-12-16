@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donor profile · LifeLink</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body data-page="donor-register" data-guard="member" class="guarded">
+<header id="nav" class="site"></header>
+<main class="wrap">
+
+<h1 id="title">Create your donor profile</h1><div id="msg" class="alert" role="alert" hidden></div>
+<form id="form" class="card" novalidate>
+<div class="row2"><label>Age<input name="age" type="number" min="18" max="65" required><span class="err" data-err="age"></span></label>
+<label>Gender (optional)<select name="gender"><option value="">Prefer not to say</option><option value="Female">Female</option><option value="Male">Male</option><option value="Other">Other</option></select><span class="err" data-err="gender"></span></label></div>
+<div class="row2"><label>Blood group<select name="bloodGroup"><option value="">Choose…</option><option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option><option value="AB+">AB+</option><option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option></select><span class="err" data-err="bloodGroup"></span></label><label>City<input name="city" type="text" required><span class="err" data-err="city"></span></label></div>
+<label>Availability<select name="availability"><option value="AVAILABLE">Available</option><option value="TEMPORARILY_UNAVAILABLE">Temporarily unavailable</option><option value="UNAVAILABLE">Unavailable</option></select><span class="err" data-err="availability"></span></label>
+<div class="row2"><label>Donated before?<select name="donatedBefore"><option value="">Not sure</option><option value="true">Yes</option><option value="false">No</option></select><span class="err" data-err="donatedBefore"></span></label><label>Last donation date (optional)<input name="lastDonationDate" type="date" ><span class="err" data-err="lastDonationDate"></span></label></div>
+<label class="check"><input type="checkbox" name="consentToContact"><span>Show me in donor search and let LifeLink notify me about matching requests. Uncheck to stay hidden.</span></label>
+<button class="btn" type="submit">Save profile</button>
+</form>
+<p class="muted">Donor eligibility (health, recent donation, travel) is decided by the hospital or blood bank, not by LifeLink.</p>
+</main>
+<footer><div class="wrap">LifeLink connects donors and patients' families. It does not test or certify donor eligibility; hospitals and blood banks must verify every donation medically.</div></footer>
+</body></html>

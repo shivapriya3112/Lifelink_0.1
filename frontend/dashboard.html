@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · LifeLink</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body data-page="dashboard" data-guard="member" class="guarded">
+<header id="nav" class="site"></header>
+<main class="wrap">
+
+<h1 id="hello">Dashboard</h1><div id="msg" class="alert" role="alert" hidden></div>
+<div class="grid two">
+<section class="card"><h2>Donor profile</h2><div id="profile"><p class="muted">Loading…</p></div></section>
+<section class="card"><div class="row"><h2>Notifications (<span id="unread">0</span> unread)</h2><button id="readall" class="btn small ghost">Mark all read</button></div><ul id="notes" class="notes"></ul></section>
+</div>
+<div class="row"><h2>My blood requests</h2><a class="btn small" href="request-blood.html">New request</a></div>
+<div id="mine"></div>
+</main>
+<footer><div class="wrap">LifeLink connects donors and patients' families. It does not test or certify donor eligibility; hospitals and blood banks must verify every donation medically.</div></footer>
+</body></html>

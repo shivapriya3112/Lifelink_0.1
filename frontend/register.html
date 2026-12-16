@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create account · LifeLink</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body data-page="register">
+<header id="nav" class="site"></header>
+<main class="wrap">
+
+<h1>Create your account</h1><div id="msg" class="alert" role="alert" hidden></div>
+<form id="form" class="card" novalidate>
+<label>Full name<input name="fullName" type="text" required autocomplete="name"><span class="err" data-err="fullName"></span></label>
+<label>Email<input name="email" type="email" required autocomplete="email"><span class="err" data-err="email"></span></label>
+<label>Phone *<input name="phone" type="tel" autocomplete="tel"><span class="err" data-err="phone"></span></label>
+<label>Password (8 characters or more)<input name="password" type="password" required minlength="8" autocomplete="new-password"><span class="err" data-err="password"></span></label>
+<label>Confirm password<input name="confirm" type="password" required autocomplete="new-password"><span class="err" data-err="confirm"></span></label>
+<label class="check"><input type="checkbox" name="consent"><span>I agree that LifeLink may store my details to run donor search and blood requests.</span></label>
+<span class="err" data-err="consent"></span>
+<button class="btn" type="submit">Create account</button>
+<p class="muted">Already registered? <a href="login.html">Log in</a></p>
+</form>
+</main>
+<footer><div class="wrap">LifeLink connects donors and patients' families. It does not test or certify donor eligibility; hospitals and blood banks must verify every donation medically.</div></footer>
+</body></html>

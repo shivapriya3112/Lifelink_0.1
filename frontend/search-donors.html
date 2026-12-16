@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find donors · LifeLink</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body data-page="search-donors">
+<header id="nav" class="site"></header>
+<main class="wrap">
+
+<h1>Find donors</h1><div id="msg" class="alert" role="alert" hidden></div>
+<form id="form" class="card" novalidate>
+<div class="row2"><label>Blood group<select name="bloodGroup"><option value="">Any</option><option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option><option value="AB+">AB+</option><option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option></select><span class="err" data-err="bloodGroup"></span></label><label>City<input name="city" type="text" ><span class="err" data-err="city"></span></label></div>
+<label>Availability<select name="availability"><option value="">Any</option><option value="AVAILABLE">Available</option><option value="TEMPORARILY_UNAVAILABLE">Temporarily unavailable</option></select><span class="err" data-err="availability"></span></label>
+<button class="btn" type="submit">Search</button>
+</form>
+<div class="note">Contact details are not shown here. <a href="request-blood.html">Submit a blood request</a> and, once approved, matching available donors are notified.</div>
+<div id="results"></div>
+</main>
+<footer><div class="wrap">LifeLink connects donors and patients' families. It does not test or certify donor eligibility; hospitals and blood banks must verify every donation medically.</div></footer>
+</body></html>

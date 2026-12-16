@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin · LifeLink</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body data-page="admin" data-guard="admin" class="guarded">
+<header id="nav" class="site"></header>
+<main class="wrap">
+
+<h1>Administration</h1><div id="msg" class="alert" role="alert" hidden></div>
+<div id="stats" class="stats"></div>
+<div class="row"><h2>Blood requests</h2>
+<label class="muted">Status <select id="statusFilter"><option value="">All</option><option value="PENDING">Pending</option><option value="APPROVED">Approved</option><option value="REJECTED">Rejected</option><option value="FULFILLED">Fulfilled</option><option value="CANCELLED">Cancelled</option></select></label></div>
+<div class="tablebox"><table><thead><tr><th>Reference</th><th>Requester</th><th>Need</th><th>Hospital</th><th>Status</th><th>Action</th></tr></thead><tbody id="reqBody"></tbody></table></div>
+<div class="pager"><button id="prev" class="btn small ghost">Previous</button><span id="pageInfo" class="muted"></span><button id="next" class="btn small ghost">Next</button></div>
+<h2>Donors</h2>
+<div class="tablebox"><table><thead><tr><th>Donor</th><th>Blood group</th><th>City</th><th>Availability</th><th>Profile</th><th>Action</th></tr></thead><tbody id="donorBody"></tbody></table></div>
+<div class="pager"><button id="dPrev" class="btn small ghost">Previous</button><span id="dPageInfo" class="muted"></span><button id="dNext" class="btn small ghost">Next</button></div>
+<dialog id="dlg"><h3 id="dlgTitle"></h3><p id="dlgHint" class="muted"></p>
+<label>Remark<textarea id="remark" rows="3" maxlength="500"></textarea></label><span id="dlgErr" class="err"></span>
+<div class="actions"><button id="dlgOk" class="btn" type="button">Confirm</button><button id="dlgCancel" class="btn ghost" type="button">Cancel</button></div></dialog>
+</main>
+<footer><div class="wrap">LifeLink connects donors and patients' families. It does not test or certify donor eligibility; hospitals and blood banks must verify every donation medically.</div></footer>
+</body></html>
